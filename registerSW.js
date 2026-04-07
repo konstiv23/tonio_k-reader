@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/tonio_k-reader/sw.js', { scope: '/tonio_k-reader/' })})}
